@@ -1,0 +1,58 @@
+# Compiled object files
+*.o
+*.obj
+*.out
+
+# Compiled libraries
+*.a
+*.lib
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executable files
+*.exe
+*.app
+
+# Build directories
+build/
+dist/
+bin/
+Debug/
+Release/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Dependency files
+*.d
+*.depend
+
+# Debugging and profiling
+*.gch
+*.pch
+vgcore.*
+callgrind.out.*
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# VS Code extensions lock file
+extensions.json
